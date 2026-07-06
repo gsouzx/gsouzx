@@ -1,16 +1,22 @@
-## Hi there 👋
+### Olá, eu sou o Guilherme 👋
 
-<!--
-**gsouzx/gsouzx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 ENGENHEIRO DE SOFTWARE / Implementação na [triv.io](https://triv.io), configurando integrações como WhatsApp Business API para clientes.
 
-Here are some ideas to get you started:
+💻 Desenvolvedor por conta própria, construindo projetos com foco em **acessibilidade e inclusão digital**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projetos em destaque: NeuroVoz.IA (assistente de voz para pessoas autistas), InclusaAI (auditor de acessibilidade web com IA) e DeepPulse (jogo de sobrevivência oceânica).
+
+🌍 Buscando oportunidades remotas internacionais como desenvolvedor.
+
+---
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,html,css,java,mysql,react)](https://skillicons.dev)
+
+---
+
+### 📌 Pinned Repositories
+
+- 🧠 **[NeuroVoz.IA](https://github.com/gsouzx/neurovoz-ia)** — Assistente de voz com IA (Next.js + ElevenLabs) para comunicação de pessoas autistas.
+- ♿ **[InclusaAI](https://github.com/gsouzx/inclusaai)** — Auditor de acessibilidade web (Next.js + Claude API) que gera score e sugestões de correção.
+- 🌊 **[DeepPulse](https://github.com/gsouzx/deeppulse)** — Jogo de sobrevivência oceânica (Vanilla JS + Node.js + Express), em migração para TypeScript/Vite com multiplayer.
+
